@@ -26,7 +26,7 @@ jobs:
       # gate on an mdbook release rather than on a dependency bump.
       - uses: taiki-e/install-action@v2
         with:
-          tool: mdbook@0.4,cargo-binstall
+          tool: mdbook@0.5,cargo-binstall
       # Preprocessors are separate binaries; a book that names one cannot build
       # without it.
       - name: Install preprocessors named in book.toml
